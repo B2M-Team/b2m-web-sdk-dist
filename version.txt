@@ -1,7 +1,7 @@
 B2Metric Web SDK
 ===================
-Version: 1.0.127
-Build Date: 2026-12-01
-Build Time: 13:26:37
+Version: 1.0.128
+Build Date: 2026-12-02
+Build Time: 10:46:01
 Build Mode: production
 ===================
